@@ -1,3 +1,4 @@
 *.mp4
 .github/
 venv/
+extracted frames/
