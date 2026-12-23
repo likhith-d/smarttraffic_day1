@@ -4,3 +4,4 @@ venv/
 extracted frames/
 CroppedFrames/
 *.png
+.ipynb_checkpoints/
