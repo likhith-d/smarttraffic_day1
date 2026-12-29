@@ -5,4 +5,5 @@ extracted frames/
 CroppedFrames/
 ffmpeg_frames/
 *.png
+*.pt
 .ipynb_checkpoints/
