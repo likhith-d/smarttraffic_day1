@@ -4,6 +4,7 @@ venv/
 extracted frames/
 CroppedFrames/
 ffmpeg_frames/
+Detected/
 *.png
 *.pt
 .ipynb_checkpoints/

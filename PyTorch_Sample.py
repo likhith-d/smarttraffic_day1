@@ -21,7 +21,7 @@ for box in results[0].boxes:
         
     if cls_id in VEHICLE_IDS and confidence >= CONF_THRESHOLD:
         print("ELIGIBLE = ",label, round(confidence, 3), coords)
-        x1, y1, x2, y2 = map(int, coords)   # floats -> whole pixel ints
+        x1, y1, x2, y2 = map(int, coords)   
         cv2.rectangle(img, (x1, y1), (x2, y2), (0,0,255), 4)
         cv2.putText(img, f"{label} {confidence:.2f}", (x1, y1-8),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.75, (0,0,0), 2)
