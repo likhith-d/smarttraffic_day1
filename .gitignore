@@ -5,6 +5,9 @@ extracted frames/
 CroppedFrames/
 ffmpeg_frames/
 Detected/
+Tracked/
+__pycache__/
+.pytest_cache/
 *.png
 *.pt
 .ipynb_checkpoints/
